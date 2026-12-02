@@ -1,17 +1,17 @@
-# Gorr, AKA Alex
+# Alessandro Rogatski
 
-**` Offensive security specialist & AI engineer`**
+AI engineer in Milan. I build complete AI systems that run on local hardware: language models, speech recognition, cloned voices, lip-sync and the software around them. Currently at Lumia SRL. Before that, freelance penetration testing and security work.
 
-I am not fancy, or a content creator, or anyone of notice really.  
+Site: [rogatski.com](https://rogatski.com) · [LinkedIn](https://www.linkedin.com/in/rogalex/)
 
-I create code for people, sometimes i get in trouble for it, other times i get paid really well.
+## Public projects
 
-# Languages, Tools and programs i can use
+- [TheSAMS](https://github.com/GorrGodSlayer/TheSAMS): a 3D control room for AI agents on Raspberry Pis. FastAPI hub, React Three Fiber front end.
+- [VibeTrader](https://github.com/GorrGodSlayer/VibeTrader): an LLM agent that paper-trades Solana tokens, with risk limits enforced in code. Retired.
+- [BloodPressure](https://github.com/GorrGodSlayer/BloodPressure): Android app that reads blood pressure from a photo of the monitor. Flutter.
 
-Below is a list of programming languages, softwares and tools i know how to use:  
-  
-Python, Bash, PowerShell, C, JavaScript, PHP, SQL, Go, Ruby, Java, Assembly, Rust, TypeScript, Groovy, Kotlin, Swift, GDScript
+Most of my work, including the local AI host I built at Lumia, is private client code. It is written up on my site.
 
-Nmap, Metasploit, Burp Suite, Wireshark, Netcat, Gobuster, Dirsearch, Nikto, Hydra, John the Ripper, Hashcat, BloodHound, Impacket, CrackMapExec, Responder, Mimikatz, sqlmap, ffuf, Enum4linux, PowerView,Aircrack-ng, Bettercap, tcpdump, WPScan, Evil-WinRM, Kerbrute, Sublist3r, theHarvester, LinPEAS, WinPEAS  
+## Tools I use most
 
-TailsOS, Ubuntu, Windows 
+Python, TypeScript, FastAPI, Node, React, three.js, PostgreSQL, SQLite, Docker, Linux. Ollama, Whisper, PyTorch. Burp Suite, Nmap.
